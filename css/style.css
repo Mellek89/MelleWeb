@@ -504,7 +504,7 @@ h3{
    padding: 0.5em;
 }
 .mockups img{
-width: 300px;
+width: 400px;
 align-items: center;
 }
 .mockups svg{
@@ -807,13 +807,23 @@ text-decoration: none;
 
 
 @media (min-width: 1024px) {
+
+  body {
+
+  font-weight: 400;
+ 
+}
   .container {
    
     margin: 0 auto;
   }
 
 
-
+ .hero h1,
+    h1{
+      
+      font-weight:400;
+    }
   .menuContainer{
     gap: 0.5em;
     margin-inline: auto;
